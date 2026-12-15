@@ -370,7 +370,7 @@ OdometerInstrument_Checkbox::OdometerInstrument_Checkbox(wxWindow *pparent, wxWi
     wxBoxSizer* instrument = new wxBoxSizer(wxVERTICAL);
     SetSizer(instrument);
 
-    m_AutoTripReset = new wxCheckBox(this, m_id, _( m_title ), wxDefaultPosition,
+    m_AutoTripReset = new wxCheckBox(this, m_id, wxGetTranslation( m_title ), wxDefaultPosition,
         wxSize(c_width,c_height));
     m_AutoTripReset->SetForegroundColour(wxColor(0,0,0));
     m_AutoTripReset->SetFont(*g_pFontTitle);

@@ -90,7 +90,7 @@ OdometerInstrument_TripResButton::OdometerInstrument_TripResButton(wxWindow *ppa
     b_height = m_TitleHeight + 12;
 
     wxBoxSizer* buttonbox = new wxBoxSizer(wxHORIZONTAL);
-    wxButton* m_pTripResetButton = new wxButton(this, m_id, _( m_title ), 
+    wxButton* m_pTripResetButton = new wxButton(this, m_id, wxGetTranslation( m_title ), 
         wxDefaultPosition, wxSize(b_width,b_height));
     m_pTripResetButton->SetForegroundColour(wxColour(0,0,0));
     m_pTripResetButton->SetFont(*g_pFontTitle);
@@ -182,7 +182,7 @@ OdometerInstrument_LegStartStopButton::OdometerInstrument_LegStartStopButton(wxW
     b_height = m_TitleHeight + 12;
 
     wxBoxSizer* buttonbox = new wxBoxSizer(wxHORIZONTAL);
-    wxButton* m_pLegStartStopButton = new wxButton(this, m_id, _( m_title ), 
+    wxButton* m_pLegStartStopButton = new wxButton(this, m_id, wxGetTranslation( m_title ), 
         wxDefaultPosition, wxSize(b_width,b_height));
     m_pLegStartStopButton->SetForegroundColour(wxColour(0,0,0));
     m_pLegStartStopButton->SetFont(*g_pFontTitle);
@@ -277,7 +277,7 @@ OdometerInstrument_LegResetButton::OdometerInstrument_LegResetButton(wxWindow *p
 
 
     wxBoxSizer* buttonbox = new wxBoxSizer(wxHORIZONTAL);
-    wxButton* m_pLegResetButton = new wxButton(this, m_id, _( m_title ), 
+    wxButton* m_pLegResetButton = new wxButton(this, m_id, wxGetTranslation( m_title ), 
         wxDefaultPosition, wxSize(b_width,b_height));
     m_pLegResetButton->SetForegroundColour(wxColour(0,0,0));
     m_pLegResetButton->SetFont(*g_pFontTitle);

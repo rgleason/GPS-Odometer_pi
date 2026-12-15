@@ -563,7 +563,7 @@ void odometer_pi::SetNMEASentence(wxString &sentence) {
                 if( m_NMEA0183.Parse() ) {
 
                     GPSQuality = m_NMEA0183.Gga.GPSQuality;
-                    if ((GPSQuality >= 0 ) && (GPSQuality <=5)) {
+                    if ((GPSQuality >= 1) && (GPSQuality <= 5)) {   // 0 = no fix
                         SignalQuality = 1;
                     } else {
                         SignalQuality = 0;
